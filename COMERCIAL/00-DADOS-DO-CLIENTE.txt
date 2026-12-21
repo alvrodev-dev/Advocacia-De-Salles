@@ -1,0 +1,41 @@
+Nome: De Salles Advocacia
+Responsável: Fabiano de Salles Junior (referência do projeto)
+Segmento: Advocacia
+Especialidade: Direito do Trabalho, conforme o briefing. Validar temas com o advogado.
+Cidade: Cachoeira Paulista – SP
+Endereço de referência: Avenida Paraibuna, 305, Jardim Trabalhista II
+Telefone: (12) 98141-9534
+Link direto do WhatsApp: https://wa.me/5512981419534
+Site existente: Não confirmado
+Instagram: Não confirmado
+Valor do projeto: R$ 800,00
+Pagamento: R$ 400,00 na contratação e R$ 400,00 na entrega
+Manutenção mensal: R$ 80,00 (opcional)
+Prazo estimado: 7 dias úteis após receber os materiais necessários
+Identidade visual: Monograma DS, verde profundo, dourado e marfim. Fotografia de biblioteca.
+Diferenciais do projeto: Oito temas trabalhistas expansíveis, etapas do atendimento, prévias de artigos e perguntas frequentes.
+Caminho da apresentação sem preços:
+C:\xampp\htdocs\empresas\02-de-salles-advocacia\apresentacao\Apresentacao_De_Salles.pdf
+C:\xampp\htdocs\empresas\02-de-salles-advocacia\apresentacao\Apresentacao_De_Salles.pptx
+Caminho da proposta com preços:
+C:\xampp\htdocs\empresas\02-de-salles-advocacia\apresentacao\Proposta_Comercial_De_Salles.pdf
+C:\xampp\htdocs\empresas\02-de-salles-advocacia\apresentacao\Proposta_Comercial_De_Salles.pptx
+
+STATUS DA NEGOCIAÇÃO
+
+[x] MVP desenvolvido
+[x] MVP revisado
+[ ] Primeiro contato realizado
+[ ] Cliente respondeu
+[ ] Apresentação enviada
+[ ] Orçamento enviado
+[ ] Em negociação
+[ ] Contrato fechado
+[ ] Sem interesse
+
+Data do primeiro contato:
+Data do próximo contato:
+Observações: Demonstração não oficial. Revisão interna, sem aprovação do escritório. WhatsApp e formulário simulados. Validar dados, registro, conteúdos e imagens antes de publicar.
+Origem: config.js, index.html, README.md e materiais comerciais locais. Número informado para prospecção. Confirmar o destinatário antes de compartilhar arquivos.
+Proponente: Álvaro José, Desenvolvedor de Sistemas, Vale do Paraíba – SP.
+Retomada: após três dias úteis sem resposta, somente se não houver recusa ou pedido para cessar o contato.
